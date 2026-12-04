@@ -17,6 +17,8 @@ status: "verified"
 description: "사용 개념: 서브넷팅, CIDR"
 prev_url: "/studies/computer-communication/forwarding-trace-practice/"
 prev_title: "패킷 전달 추적 연습"
+next_url: "/studies/computer-communication/final-prep/"
+next_title: "기말시험 대비"
 math: true
 mermaid: false
 code_count: 1

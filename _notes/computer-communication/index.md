@@ -8,8 +8,8 @@ course_url: "/studies/computer-communication/"
 track: "컴퓨터 과학"
 track_sub: "컴퓨터 시스템"
 concepts: 98
-practices: 13
-codes: 147
+practices: 14
+codes: 148
 last_modified_at: "2026-12-05"
 date: "2026-12-05"
 description: "컴퓨터 통신 공부 노트: 개념 문서, 연습 문제, 코드"

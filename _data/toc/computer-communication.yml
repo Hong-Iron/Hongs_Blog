@@ -136,3 +136,6 @@
     - {n: "97", t: "CIDR", u: "/studies/computer-communication/cidr/", k: "concept"}
     - {n: "97", t: "서브넷·CIDR 포워딩 예제 사다리", u: "/studies/computer-communication/subnet-cidr-ladder/", k: "practice"}
     - {n: "98", t: "NAT와 공유기", u: "/studies/computer-communication/nat/", k: "concept"}
+- title: "그 밖의 문서"
+  items:
+    - {n: "99", t: "기말시험 대비", u: "/studies/computer-communication/final-prep/", k: "practice"}
