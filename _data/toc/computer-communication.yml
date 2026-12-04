@@ -80,3 +80,59 @@
     - {n: "59", t: "Go-Back-N과 Selective Repeat 비교", u: "/studies/computer-communication/gbn-sr-compared/", k: "concept"}
     - {n: "60", t: "슬라이딩 윈도우 세부 알고리즘", u: "/studies/computer-communication/sliding-window-algorithm/", k: "concept"}
     - {n: "60", t: "슬라이딩 윈도우 동작 점검 연습", u: "/studies/computer-communication/sliding-window-check/", k: "practice"}
+- title: "슬라이딩 윈도우 구현과 이더넷"
+  items:
+    - {n: "61", t: "순서 번호 공간", u: "/studies/computer-communication/sequence-number-space/", k: "concept"}
+    - {n: "62", t: "슬라이딩 윈도우 구현", u: "/studies/computer-communication/sliding-window-implementation/", k: "concept"}
+    - {n: "63", t: "프로토콜 계층의 실체", u: "/studies/computer-communication/protocol-layer-entities/", k: "concept"}
+    - {n: "64", t: "이더넷 물리 구성", u: "/studies/computer-communication/ethernet-physical/", k: "concept"}
+    - {n: "65", t: "MAC 주소와 이더넷 프레임", u: "/studies/computer-communication/ethernet-frame/", k: "concept"}
+    - {n: "66", t: "CSMA/CD", u: "/studies/computer-communication/csma-cd/", k: "concept"}
+    - {n: "66", t: "CSMA/CD 계산 연습", u: "/studies/computer-communication/csma-cd-practice/", k: "practice"}
+- title: "이더넷 평가, 토큰링과 무선 LAN"
+  items:
+    - {n: "67", t: "이더넷 평가와 확장", u: "/studies/computer-communication/ethernet-evaluation/", k: "concept"}
+    - {n: "68", t: "토큰링과 FDDI", u: "/studies/computer-communication/token-ring/", k: "concept"}
+    - {n: "69", t: "무선 LAN 구조", u: "/studies/computer-communication/wireless-lan/", k: "concept"}
+    - {n: "70", t: "확산 스펙트럼", u: "/studies/computer-communication/spread-spectrum/", k: "concept"}
+    - {n: "71", t: "CDMA", u: "/studies/computer-communication/cdma/", k: "concept"}
+    - {n: "71", t: "CDMA 예제 사다리", u: "/studies/computer-communication/cdma-ladder/", k: "practice"}
+    - {n: "72", t: "숨은 노드와 노출 노드", u: "/studies/computer-communication/hidden-exposed-node/", k: "concept"}
+    - {n: "73", t: "CSMA/CA와 RTS/CTS", u: "/studies/computer-communication/csma-ca/", k: "concept"}
+- title: "무선 LAN 마무리, 네트워크 어댑터와 스위칭"
+  items:
+    - {n: "74", t: "무선 LAN 이동성과 프레임", u: "/studies/computer-communication/wlan-mobility/", k: "concept"}
+    - {n: "75", t: "매체 접근 제어 방식 비교", u: "/studies/computer-communication/mac-protocols-compared/", k: "concept"}
+    - {n: "76", t: "네트워크 어댑터", u: "/studies/computer-communication/network-adapter/", k: "concept"}
+    - {n: "77", t: "스위치와 확장성 있는 네트워크", u: "/studies/computer-communication/switch-scalable-network/", k: "concept"}
+    - {n: "78", t: "데이터그램", u: "/studies/computer-communication/datagram/", k: "concept"}
+    - {n: "79", t: "가상 회선 스위칭", u: "/studies/computer-communication/virtual-circuit/", k: "concept"}
+    - {n: "80", t: "가상 회선과 데이터그램 비교", u: "/studies/computer-communication/vc-vs-datagram/", k: "concept"}
+    - {n: "81", t: "소스 라우팅", u: "/studies/computer-communication/source-routing/", k: "concept"}
+    - {n: "82", t: "스위치 성능", u: "/studies/computer-communication/switch-performance/", k: "concept"}
+- title: "브리지, ATM과 인터넷"
+  items:
+    - {n: "83", t: "브리지와 확장 LAN", u: "/studies/computer-communication/bridge-extended-lan/", k: "concept"}
+    - {n: "84", t: "학습 브리지", u: "/studies/computer-communication/learning-bridge/", k: "concept"}
+    - {n: "84", t: "학습 브리지 추적 연습", u: "/studies/computer-communication/learning-bridge-practice/", k: "practice"}
+    - {n: "85", t: "ATM", u: "/studies/computer-communication/atm/", k: "concept"}
+    - {n: "86", t: "인터넷과 IP 서비스 모델", u: "/studies/computer-communication/internet-service-model/", k: "concept"}
+    - {n: "87", t: "리피터·브리지·라우터 비교", u: "/studies/computer-communication/repeater-bridge-router/", k: "concept"}
+    - {n: "88", t: "IP 패킷 헤더", u: "/studies/computer-communication/ip-header/", k: "concept"}
+- title: "단편화, IP 주소와 포워딩, ARP·DHCP"
+  items:
+    - {n: "89", t: "단편화와 재조립", u: "/studies/computer-communication/fragmentation/", k: "concept"}
+    - {n: "89", t: "단편화 예제 사다리", u: "/studies/computer-communication/fragmentation-ladder/", k: "practice"}
+    - {n: "90", t: "IP 주소와 클래스", u: "/studies/computer-communication/ip-address/", k: "concept"}
+    - {n: "91", t: "데이터그램 포워딩", u: "/studies/computer-communication/datagram-forwarding/", k: "concept"}
+    - {n: "92", t: "전달 과정에서 바뀌는 주소", u: "/studies/computer-communication/address-change-in-forwarding/", k: "concept"}
+    - {n: "92", t: "패킷 전달 추적 연습", u: "/studies/computer-communication/forwarding-trace-practice/", k: "practice"}
+    - {n: "93", t: "ARP", u: "/studies/computer-communication/arp/", k: "concept"}
+    - {n: "94", t: "DHCP", u: "/studies/computer-communication/dhcp/", k: "concept"}
+- title: "ICMP, 서브넷팅, CIDR, NAT"
+  items:
+    - {n: "95", t: "ICMP", u: "/studies/computer-communication/icmp/", k: "concept"}
+    - {n: "96", t: "서브넷팅", u: "/studies/computer-communication/subnetting/", k: "concept"}
+    - {n: "97", t: "CIDR", u: "/studies/computer-communication/cidr/", k: "concept"}
+    - {n: "97", t: "서브넷·CIDR 포워딩 예제 사다리", u: "/studies/computer-communication/subnet-cidr-ladder/", k: "practice"}
+    - {n: "98", t: "NAT와 공유기", u: "/studies/computer-communication/nat/", k: "concept"}

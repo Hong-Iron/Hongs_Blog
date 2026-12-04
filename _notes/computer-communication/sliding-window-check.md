@@ -17,6 +17,8 @@ status: "verified"
 description: "사용 개념: 슬라이딩 윈도우 세부 알고리즘, Go-Back-N, Selective Repeat, 정지 대기 사용률"
 prev_url: "/studies/computer-communication/utilization-ladder/"
 prev_title: "링크 사용률 예제 사다리"
+next_url: "/studies/computer-communication/csma-cd-practice/"
+next_title: "CSMA/CD 계산 연습"
 math: true
 mermaid: false
 code_count: 1

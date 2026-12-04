@@ -1,5 +1,10 @@
 # Update log shown at the bottom of /about/ (about.html). Newest first.
 # Each entry: date, title, items (one line each).
+- date: 2026-12-05
+  title: 컴퓨터 통신 이더넷부터 NAT까지 추가
+  items:
+    - 컴퓨터 통신에 개념 38개와 연습 6개를 더했어요. 슬라이딩 윈도우 구현, 이더넷과 CSMA/CD, 토큰링, 무선 LAN과 CSMA/CA, CDMA, 데이터그램과 가상 회선, 학습 브리지, ATM, IP 헤더와 단편화, IP 주소, 포워딩, ARP, DHCP, ICMP, 서브넷, CIDR, NAT까지예요.
+    - 계산과 동작은 모두 코드로 다시 돌려 확인했어요. 연습은 CSMA/CD 계산, CDMA 예제 사다리, 학습 브리지 추적, 단편화 예제 사다리, 패킷 전달 추적, 서브넷·CIDR 포워딩 예제 사다리예요.
 - date: 2026-11-26
   title: 휴먼 인터페이스 미디어 나머지 강의 추가
   items:

@@ -1,0 +1,1417 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="534.687946pt" height="303.720522pt" viewBox="0 0 534.687946 303.720522" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 303.720522 
+L 534.687946 303.720522 
+L 534.687946 0 
+L 0 0 
+L 0 303.720522 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 113.505089 34.867826 
+L 163.990804 34.867826 
+L 163.990804 56.802783 
+L 214.476518 56.802783 
+L 214.476518 34.867826 
+L 264.962232 34.867826 
+L 264.962232 56.802783 
+L 315.447946 56.802783 
+L 315.447946 56.802783 
+L 365.933661 56.802783 
+L 365.933661 34.867826 
+L 416.419375 34.867826 
+L 416.419375 56.802783 
+L 466.905089 56.802783 
+L 466.905089 34.867826 
+L 517.390804 34.867826 
+" clip-path="url(#pb1390f1eea)" style="fill: none; stroke: #3b82c4; stroke-width: 1.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 113.505089 45.835304 
+L 517.390804 45.835304 
+" clip-path="url(#pb1390f1eea)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #888888; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 113.505089 94.405565 
+L 163.990804 94.405565 
+L 163.990804 94.405565 
+L 214.476518 94.405565 
+L 214.476518 116.340522 
+L 264.962232 116.340522 
+L 264.962232 116.340522 
+L 315.447946 116.340522 
+L 315.447946 94.405565 
+L 365.933661 94.405565 
+L 365.933661 94.405565 
+L 416.419375 94.405565 
+L 416.419375 116.340522 
+L 466.905089 116.340522 
+L 466.905089 116.340522 
+L 517.390804 116.340522 
+" clip-path="url(#pb1390f1eea)" style="fill: none; stroke: #d9622b; stroke-width: 1.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 113.505089 105.373043 
+L 517.390804 105.373043 
+" clip-path="url(#pb1390f1eea)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #888888; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 113.505089 155.510087 
+L 163.990804 155.510087 
+L 163.990804 171.177913 
+L 214.476518 171.177913 
+L 214.476518 171.177913 
+L 264.962232 171.177913 
+L 264.962232 186.845739 
+L 315.447946 186.845739 
+L 315.447946 171.177913 
+L 365.933661 171.177913 
+L 365.933661 155.510087 
+L 416.419375 155.510087 
+L 416.419375 186.845739 
+L 466.905089 186.845739 
+L 466.905089 171.177913 
+L 517.390804 171.177913 
+" clip-path="url(#pb1390f1eea)" style="fill: none; stroke: #9b59b6; stroke-width: 1.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 113.505089 171.177913 
+L 517.390804 171.177913 
+" clip-path="url(#pb1390f1eea)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #888888; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 113.505089 227.582087 
+L 163.990804 227.582087 
+L 163.990804 243.249913 
+L 214.476518 243.249913 
+L 214.476518 243.249913 
+L 264.962232 243.249913 
+L 264.962232 227.582087 
+L 315.447946 227.582087 
+L 315.447946 243.249913 
+L 365.933661 243.249913 
+L 365.933661 258.917739 
+L 416.419375 258.917739 
+L 416.419375 258.917739 
+L 466.905089 258.917739 
+L 466.905089 243.249913 
+L 517.390804 243.249913 
+" clip-path="url(#pb1390f1eea)" style="fill: none; stroke: #3a9a5b; stroke-width: 1.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 113.505089 243.249913 
+L 517.390804 243.249913 
+" clip-path="url(#pb1390f1eea)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #888888; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 315.447946 271.452 
+L 315.447946 23.900348 
+" clip-path="url(#pb1390f1eea)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #888888"/>
+   </g>
+   <g id="text_1">
+    <!-- A가 보내는 칩 -->
+    <g style="fill: #888888" transform="translate(43.8 48.835304) scale(0.1 -0.1)">
+     <defs>
+      <path id="AppleSDGothicNeo-Regular-22" d="M 122 269 
+L 608 269 
+L 1050 1523 
+L 2771 1523 
+L 3226 269 
+L 3757 269 
+L 2189 4563 
+L 1696 4563 
+L 122 269 
+z
+M 1901 3885 
+L 1914 3885 
+L 2611 1952 
+L 1197 1952 
+L 1901 3885 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-43e" d="M 4544 5146 
+L 4058 5146 
+L 4058 -448 
+L 4544 -448 
+L 4544 2400 
+L 5459 2400 
+L 5459 2816 
+L 4544 2816 
+L 4544 5146 
+z
+M 3091 4544 
+L 461 4544 
+L 461 4134 
+L 2566 4134 
+C 2464 2874 1664 1696 269 1050 
+L 570 666 
+C 2010 1414 3059 2726 3091 4544 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-1" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-801" d="M 4678 1798 
+L 4678 4762 
+L 4192 4762 
+L 4192 3731 
+L 1344 3731 
+L 1344 4762 
+L 851 4762 
+L 851 1798 
+L 2515 1798 
+L 2515 659 
+L 243 659 
+L 243 250 
+L 5293 250 
+L 5293 659 
+L 3002 659 
+L 3002 1798 
+L 4678 1798 
+z
+M 4192 2202 
+L 1344 2202 
+L 1344 3328 
+L 4192 3328 
+L 4192 2202 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-572" d="M 4960 -448 
+L 4960 5146 
+L 4480 5146 
+L 4480 2918 
+L 3744 2918 
+L 3744 5011 
+L 3270 5011 
+L 3270 -160 
+L 3744 -160 
+L 3744 2509 
+L 4480 2509 
+L 4480 -448 
+L 4960 -448 
+z
+M 2893 1626 
+C 2483 1517 1555 1440 973 1453 
+L 973 4531 
+L 486 4531 
+L 486 1030 
+L 915 1030 
+C 1626 1030 2483 1107 2950 1216 
+L 2893 1626 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-5d7" d="M 5293 1850 
+L 5293 2259 
+L 243 2259 
+L 243 1850 
+L 5293 1850 
+z
+M 4755 -326 
+L 4755 77 
+L 1389 77 
+L 1389 1325 
+L 902 1325 
+L 902 -326 
+L 4755 -326 
+z
+M 4730 2957 
+L 4730 3360 
+L 1408 3360 
+L 1408 4909 
+L 922 4909 
+L 922 2957 
+L 4730 2957 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-b9d" d="M 4813 -371 
+L 4813 1773 
+L 4333 1773 
+L 4333 1107 
+L 1696 1107 
+L 1696 1760 
+L 1216 1760 
+L 1216 -371 
+L 4813 -371 
+z
+M 3520 3840 
+L 3520 4237 
+L 461 4237 
+L 461 3840 
+L 1741 3840 
+L 1741 3827 
+C 1741 3110 1062 2477 326 2259 
+L 589 1869 
+C 1235 2099 1811 2624 1990 3123 
+C 2253 2611 2842 2182 3328 2035 
+L 3578 2426 
+C 2931 2579 2240 3130 2240 3840 
+L 3520 3840 
+z
+M 4333 26 
+L 1696 26 
+L 1696 717 
+L 4333 717 
+L 4333 26 
+z
+M 4326 2067 
+L 4813 2067 
+L 4813 5146 
+L 4326 5146 
+L 4326 2067 
+z
+M 2726 4634 
+L 2726 5037 
+L 1203 5037 
+L 1203 4634 
+L 2726 4634 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#AppleSDGothicNeo-Regular-22"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-43e" transform="translate(60.5 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(147 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-801" transform="translate(173.296875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-572" transform="translate(259.796875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-5d7" transform="translate(346.296875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(432.796875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-b9d" transform="translate(459.09375 0)"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- +1 -->
+    <g style="fill: #3b82c4" transform="translate(134.472946 28.257548) scale(0.095 -0.095)">
+     <defs>
+      <path id="AppleSDGothicNeo-Regular-c" d="M 1562 883 
+L 2016 883 
+L 2016 2125 
+L 3206 2125 
+L 3206 2554 
+L 2016 2554 
+L 2016 3808 
+L 1562 3808 
+L 1562 2554 
+L 346 2554 
+L 346 2125 
+L 1562 2125 
+L 1562 883 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-12" d="M 1146 243 
+L 1632 243 
+L 1632 4634 
+L 1363 4634 
+L 352 4160 
+L 352 3866 
+L 1146 4051 
+L 1146 243 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- -1 -->
+    <g style="fill: #3b82c4" transform="translate(185.760965 69.113061) scale(0.095 -0.095)">
+     <defs>
+      <path id="AppleSDGothicNeo-Regular-e" d="M 333 2138 
+L 2445 2138 
+L 2445 2560 
+L 333 2560 
+L 333 2138 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(37.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- +1 -->
+    <g style="fill: #3b82c4" transform="translate(235.444375 28.257548) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- -1 -->
+    <g style="fill: #3b82c4" transform="translate(286.732394 69.113061) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(37.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <!-- -1 -->
+    <g style="fill: #3b82c4" transform="translate(337.218108 69.113061) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(37.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <!-- +1 -->
+    <g style="fill: #3b82c4" transform="translate(386.901518 28.257548) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- -1 -->
+    <g style="fill: #3b82c4" transform="translate(438.189537 69.113061) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(37.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- +1 -->
+    <g style="fill: #3b82c4" transform="translate(487.872946 28.257548) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <!-- B가 보내는 칩 -->
+    <g style="fill: #888888" transform="translate(43.990625 108.373043) scale(0.1 -0.1)">
+     <defs>
+      <path id="AppleSDGothicNeo-Regular-23" d="M 550 269 
+L 1990 269 
+C 2957 269 3443 768 3443 1478 
+C 3443 2131 3059 2432 2534 2515 
+L 2534 2547 
+C 3040 2694 3251 3034 3251 3482 
+C 3251 4166 2854 4563 1862 4563 
+L 550 4563 
+L 550 269 
+z
+M 1056 691 
+L 1056 2285 
+L 1907 2285 
+C 2547 2285 2906 2067 2906 1510 
+C 2906 960 2579 691 1958 691 
+L 1056 691 
+z
+M 1056 2688 
+L 1056 4134 
+L 1824 4134 
+C 2426 4134 2733 3962 2733 3424 
+C 2733 2867 2330 2688 1792 2688 
+L 1056 2688 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#AppleSDGothicNeo-Regular-23"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-43e" transform="translate(58.59375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(145.09375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-801" transform="translate(171.390625 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-572" transform="translate(257.890625 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-5d7" transform="translate(344.390625 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(430.890625 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-b9d" transform="translate(457.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- +1 -->
+    <g style="fill: #d9622b" transform="translate(134.472946 87.795287) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- +1 -->
+    <g style="fill: #d9622b" transform="translate(184.958661 87.795287) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- -1 -->
+    <g style="fill: #d9622b" transform="translate(236.24668 128.6508) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(37.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- -1 -->
+    <g style="fill: #d9622b" transform="translate(286.732394 128.6508) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(37.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- +1 -->
+    <g style="fill: #d9622b" transform="translate(336.415804 87.795287) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- +1 -->
+    <g style="fill: #d9622b" transform="translate(386.901518 87.795287) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- -1 -->
+    <g style="fill: #d9622b" transform="translate(438.189537 128.6508) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(37.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- -1 -->
+    <g style="fill: #d9622b" transform="translate(488.675251 128.6508) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(37.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- 공중에서 더해진 신호 Z -->
+    <g style="fill: #888888" transform="translate(7.2 174.177913) scale(0.1 -0.1)">
+     <defs>
+      <path id="AppleSDGothicNeo-Regular-495" d="M 4762 608 
+C 4762 1235 4064 1619 2758 1619 
+C 1453 1619 742 1235 742 608 
+C 742 -19 1453 -397 2758 -397 
+C 4064 -397 4762 -19 4762 608 
+z
+M 4282 608 
+C 4282 218 3693 -6 2758 -6 
+C 1811 -6 1229 218 1229 608 
+C 1229 992 1811 1222 2758 1222 
+C 3693 1222 4282 992 4282 608 
+z
+M 5293 2074 
+L 5293 2477 
+L 2810 2477 
+L 2810 3661 
+L 2323 3661 
+L 2323 2477 
+L 243 2477 
+L 243 2074 
+L 5293 2074 
+z
+M 4698 4838 
+L 800 4838 
+L 800 4435 
+L 4198 4435 
+L 4192 3981 
+C 4186 3725 4147 3219 4058 2912 
+L 4538 2848 
+C 4627 3194 4698 3872 4698 4339 
+L 4698 4838 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-aba" d="M 4736 563 
+C 4736 1158 4083 1504 3002 1549 
+L 3002 2138 
+L 5293 2138 
+L 5293 2541 
+L 243 2541 
+L 243 2138 
+L 2515 2138 
+L 2515 1549 
+C 1446 1498 806 1152 806 563 
+C 806 -77 1549 -429 2765 -429 
+C 3987 -429 4736 -77 4736 563 
+z
+M 5030 3302 
+C 4256 3373 3219 3789 3053 4454 
+L 4813 4454 
+L 4813 4851 
+L 717 4851 
+L 717 4454 
+L 2496 4454 
+C 2336 3789 1376 3373 506 3296 
+L 723 2886 
+C 1709 3034 2547 3494 2765 4013 
+C 3046 3501 3878 3046 4813 2893 
+L 5030 3302 
+z
+M 2765 1152 
+C 3648 1152 4237 960 4237 563 
+C 4237 154 3654 -32 2765 -32 
+C 1888 -32 1306 154 1306 563 
+C 1306 960 1888 1152 2765 1152 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-9c0" d="M 1562 4659 
+C 749 4659 333 3866 333 2746 
+C 333 1619 749 832 1562 832 
+C 2330 832 2739 1517 2790 2528 
+L 3392 2528 
+L 3392 -179 
+L 3866 -179 
+L 3866 5037 
+L 3392 5037 
+L 3392 2931 
+L 2790 2931 
+C 2752 3949 2336 4659 1562 4659 
+z
+M 2310 2746 
+C 2310 1837 2016 1261 1562 1261 
+C 1114 1261 826 1837 826 2746 
+C 826 3648 1114 4230 1562 4230 
+C 2016 4230 2310 3648 2310 2746 
+z
+M 4960 -448 
+L 4960 5146 
+L 4480 5146 
+L 4480 -448 
+L 4960 -448 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-8b2" d="M 4832 -448 
+L 4832 5146 
+L 4346 5146 
+L 4346 3149 
+L 3040 3149 
+L 3040 2739 
+L 4346 2739 
+L 4346 -448 
+L 4832 -448 
+z
+M 3590 1261 
+C 2822 1709 2157 2618 2157 3642 
+L 2157 4659 
+L 1651 4659 
+L 1651 3622 
+C 1651 2630 1005 1638 192 1126 
+L 512 762 
+C 1158 1229 1709 1920 1907 2618 
+C 2131 1946 2778 1235 3290 890 
+L 3590 1261 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-60a" d="M 4806 -448 
+L 4806 5146 
+L 4320 5146 
+L 4320 3104 
+L 2669 3104 
+L 2669 2688 
+L 4320 2688 
+L 4320 -448 
+L 4806 -448 
+z
+M 3475 1536 
+C 2854 1414 1792 1331 960 1363 
+L 960 4179 
+L 3110 4179 
+L 3110 4589 
+L 474 4589 
+L 474 947 
+L 858 941 
+C 1856 922 2912 998 3533 1114 
+L 3475 1536 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-ce7" d="M 4960 -448 
+L 4960 5146 
+L 4480 5146 
+L 4480 2861 
+L 3808 2861 
+L 3808 5011 
+L 3334 5011 
+L 3334 -166 
+L 3808 -166 
+L 3808 2451 
+L 4480 2451 
+L 4480 -448 
+L 4960 -448 
+z
+M 2912 1939 
+C 2912 2611 2413 3059 1690 3059 
+C 973 3059 467 2618 467 1939 
+C 467 1299 973 826 1690 826 
+C 2413 826 2912 1267 2912 1939 
+z
+M 2445 1939 
+C 2445 1517 2131 1229 1690 1229 
+C 1248 1229 941 1504 941 1939 
+C 941 2368 1248 2650 1690 2650 
+C 2131 2650 2445 2368 2445 1939 
+z
+M 3014 3379 
+L 3014 3782 
+L 230 3782 
+L 230 3379 
+L 3014 3379 
+z
+M 2413 4294 
+L 2413 4717 
+L 883 4717 
+L 883 4294 
+L 2413 4294 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-ad3" d="M 480 4218 
+L 1754 4218 
+C 1754 3981 1754 3872 1747 3795 
+C 1702 3059 1011 2349 307 2074 
+L 589 1696 
+C 1190 1958 1843 2566 1990 3091 
+C 2221 2586 2829 2061 3360 1843 
+L 3635 2234 
+C 2995 2445 2291 3072 2253 3789 
+C 2246 3872 2246 3981 2246 4218 
+L 3526 4218 
+L 3526 4627 
+L 480 4627 
+L 480 4218 
+z
+M 4934 -301 
+L 4934 102 
+L 1690 102 
+L 1690 1440 
+L 1203 1440 
+L 1203 -301 
+L 4934 -301 
+z
+M 4813 1082 
+L 4813 5146 
+L 4326 5146 
+L 4326 1082 
+L 4813 1082 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-928" d="M 4813 1082 
+L 4813 5146 
+L 4326 5146 
+L 4326 1082 
+L 4813 1082 
+z
+M 3622 2355 
+C 2957 2592 2202 3283 2202 4218 
+L 2202 4826 
+L 1709 4826 
+L 1709 4205 
+C 1709 3309 986 2490 250 2163 
+L 544 1779 
+C 1152 2086 1798 2733 1965 3334 
+C 2195 2746 2771 2214 3347 1965 
+L 3622 2355 
+z
+M 4934 -275 
+L 4934 128 
+L 1690 128 
+L 1690 1446 
+L 1203 1446 
+L 1203 -275 
+L 4934 -275 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-d10" d="M 4570 2317 
+C 4570 2938 3866 3277 2771 3277 
+C 1683 3277 979 2938 979 2317 
+C 979 1747 1574 1408 2522 1363 
+L 2522 621 
+L 243 621 
+L 243 211 
+L 5293 211 
+L 5293 621 
+L 3008 621 
+L 3008 1363 
+C 3962 1402 4570 1741 4570 2317 
+z
+M 4058 2317 
+C 4058 1920 3437 1754 2771 1754 
+C 2118 1754 1491 1920 1491 2317 
+C 1491 2714 2118 2880 2771 2880 
+C 3430 2880 4058 2714 4058 2317 
+z
+M 5056 3578 
+L 5056 3987 
+L 486 3987 
+L 486 3578 
+L 5056 3578 
+z
+M 3770 4448 
+L 3770 4870 
+L 1754 4870 
+L 1754 4448 
+L 3770 4448 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-3b" d="M 250 269 
+L 3162 269 
+L 3162 698 
+L 851 698 
+L 851 717 
+L 3226 4186 
+L 3226 4563 
+L 416 4563 
+L 416 4134 
+L 2618 4134 
+L 2618 4115 
+L 250 653 
+L 250 269 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#AppleSDGothicNeo-Regular-495"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-aba" transform="translate(86.5 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-9c0" transform="translate(173 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-8b2" transform="translate(259.5 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(346 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-60a" transform="translate(372.296875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-ce7" transform="translate(458.796875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-ad3" transform="translate(545.296875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(631.796875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-928" transform="translate(658.09375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-d10" transform="translate(744.59375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(831.09375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-3b" transform="translate(857.390625 0)"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <!-- +2 -->
+    <g style="fill: #9b59b6" transform="translate(133.637243 148.899809) scale(0.095 -0.095)">
+     <defs>
+      <path id="AppleSDGothicNeo-Regular-13" d="M 397 269 
+L 3066 269 
+L 3066 704 
+L 1107 704 
+L 1779 1382 
+C 2522 2138 2970 2650 2970 3392 
+C 2970 4160 2502 4640 1638 4640 
+C 1152 4640 717 4422 448 4250 
+L 595 3846 
+C 845 4019 1190 4198 1555 4198 
+C 2163 4198 2438 3917 2438 3347 
+C 2438 2733 2029 2266 1421 1632 
+L 397 570 
+L 397 269 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-13" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <!-- 0 -->
+    <g style="fill: #9b59b6" transform="translate(186.241161 164.567635) scale(0.095 -0.095)">
+     <defs>
+      <path id="AppleSDGothicNeo-Regular-11" d="M 2022 192 
+C 2893 192 3558 787 3558 2240 
+L 3558 2630 
+C 3558 4122 2867 4634 2029 4634 
+C 1184 4634 448 4122 448 2605 
+L 448 2246 
+C 448 794 1139 192 2022 192 
+z
+M 2022 614 
+C 1350 614 992 1126 992 2195 
+L 992 2669 
+C 992 3744 1357 4211 2029 4211 
+C 2688 4211 3040 3718 3040 2637 
+L 3040 2163 
+C 3040 1062 2682 614 2022 614 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#AppleSDGothicNeo-Regular-11"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <!-- 0 -->
+    <g style="fill: #9b59b6" transform="translate(236.726875 164.567635) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-11"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- -2 -->
+    <g style="fill: #9b59b6" transform="translate(285.768292 199.156017) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-13" transform="translate(40.109375 0)"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <!-- 0 -->
+    <g style="fill: #9b59b6" transform="translate(337.698304 164.567635) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-11"/>
+    </g>
+   </g>
+   <g id="text_25">
+    <!-- +2 -->
+    <g style="fill: #9b59b6" transform="translate(386.065815 148.899809) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-13" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_26">
+    <!-- -2 -->
+    <g style="fill: #9b59b6" transform="translate(437.225435 199.156017) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-13" transform="translate(40.109375 0)"/>
+    </g>
+   </g>
+   <g id="text_27">
+    <!-- 0 -->
+    <g style="fill: #9b59b6" transform="translate(489.155446 164.567635) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-11"/>
+    </g>
+   </g>
+   <g id="text_28">
+    <!-- Z × A의 코드 -->
+    <g style="fill: #888888" transform="translate(47.409375 246.249913) scale(0.1 -0.1)">
+     <defs>
+      <path id="AppleSDGothicNeo-Regular-83" d="M 346 1203 
+L 653 896 
+L 1786 2042 
+L 2918 896 
+L 3213 1190 
+C 2848 1562 2451 1965 2074 2336 
+L 3213 3462 
+L 2906 3770 
+L 1773 2637 
+L 640 3789 
+L 346 3494 
+L 1478 2349 
+L 346 1203 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-a44" d="M 4352 5146 
+L 4352 -448 
+L 4838 -448 
+L 4838 5146 
+L 4352 5146 
+z
+M 3469 3379 
+C 3469 4198 2842 4710 2016 4710 
+C 1203 4710 557 4166 557 3379 
+C 557 2630 1190 2080 2016 2080 
+C 2822 2080 3469 2586 3469 3379 
+z
+M 2995 3379 
+C 2995 2854 2547 2490 2016 2490 
+C 1472 2490 1030 2861 1030 3379 
+C 1030 3904 1478 4294 2016 4294 
+C 2560 4294 2995 3942 2995 3379 
+z
+M 4026 973 
+L 3981 1370 
+C 3571 1318 2848 1274 2067 1248 
+C 1389 1210 730 1197 250 1203 
+L 339 774 
+C 762 781 1376 800 2035 832 
+C 2746 864 3546 915 4026 973 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-bcf" d="M 832 4557 
+L 832 4154 
+L 4160 4154 
+L 4160 3712 
+C 4160 3546 4154 3366 4147 3168 
+L 678 3040 
+L 755 2611 
+L 4122 2784 
+C 4083 2253 4026 1734 3962 1466 
+L 4435 1414 
+C 4595 2125 4659 3213 4659 3962 
+L 4659 4557 
+L 832 4557 
+z
+M 5293 314 
+L 5293 723 
+L 2707 723 
+L 2707 2202 
+L 2221 2202 
+L 2221 723 
+L 243 723 
+L 243 314 
+L 5293 314 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-658" d="M 4685 1958 
+L 4685 2362 
+L 1363 2362 
+L 1363 4186 
+L 4634 4186 
+L 4634 4589 
+L 877 4589 
+L 877 1958 
+L 4685 1958 
+z
+M 5293 320 
+L 5293 730 
+L 243 730 
+L 243 320 
+L 5293 320 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#AppleSDGothicNeo-Regular-3b"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(54.203125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-83" transform="translate(80.5 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(136.90625 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-22" transform="translate(163.203125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-a44" transform="translate(223.703125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(310.203125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-bcf" transform="translate(336.5 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-658" transform="translate(423 0)"/>
+    </g>
+   </g>
+   <g id="text_29">
+    <!-- +2 -->
+    <g style="fill: #3a9a5b" transform="translate(133.637243 220.971809) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-13" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_30">
+    <!-- 0 -->
+    <g style="fill: #3a9a5b" transform="translate(186.241161 236.639635) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-11"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <!-- 0 -->
+    <g style="fill: #3a9a5b" transform="translate(236.726875 236.639635) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-11"/>
+    </g>
+   </g>
+   <g id="text_32">
+    <!-- +2 -->
+    <g style="fill: #3a9a5b" transform="translate(285.094386 220.971809) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-c"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-13" transform="translate(54.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <!-- 0 -->
+    <g style="fill: #3a9a5b" transform="translate(337.698304 236.639635) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-11"/>
+    </g>
+   </g>
+   <g id="text_34">
+    <!-- -2 -->
+    <g style="fill: #3a9a5b" transform="translate(386.739721 271.228017) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-13" transform="translate(40.109375 0)"/>
+    </g>
+   </g>
+   <g id="text_35">
+    <!-- -2 -->
+    <g style="fill: #3a9a5b" transform="translate(437.225435 271.228017) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-e"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-13" transform="translate(40.109375 0)"/>
+    </g>
+   </g>
+   <g id="text_36">
+    <!-- 0 -->
+    <g style="fill: #3a9a5b" transform="translate(489.155446 236.639635) scale(0.095 -0.095)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-11"/>
+    </g>
+   </g>
+   <g id="text_37">
+    <!-- 칩 4개 합 = +4, ÷4 = +1 -->
+    <g style="fill: #3a9a5b" transform="translate(167.707768 288.285913) scale(0.1 -0.1)">
+     <defs>
+      <path id="AppleSDGothicNeo-Regular-15" d="M 2214 166 
+L 2682 166 
+L 2682 1171 
+L 3398 1171 
+L 3398 1587 
+L 2682 1587 
+L 2682 4621 
+L 2285 4621 
+L 186 1555 
+L 186 1171 
+L 2214 1171 
+L 2214 166 
+z
+M 730 1587 
+L 2214 3814 
+L 2214 1587 
+L 730 1587 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-450" d="M 4960 -448 
+L 4960 5146 
+L 4480 5146 
+L 4480 2944 
+L 3750 2944 
+L 3750 5011 
+L 3270 5011 
+L 3270 -166 
+L 3750 -166 
+L 3750 2541 
+L 4480 2541 
+L 4480 -448 
+L 4960 -448 
+z
+M 2656 4486 
+L 416 4486 
+L 416 4077 
+L 2144 4077 
+C 2093 2938 1408 1747 224 1075 
+L 550 717 
+C 1875 1517 2637 2822 2656 4486 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-ce4" d="M 5395 3155 
+L 5395 3565 
+L 4544 3565 
+L 4544 5146 
+L 4058 5146 
+L 4058 1901 
+L 4544 1901 
+L 4544 3155 
+L 5395 3155 
+z
+M 4544 -410 
+L 4544 1632 
+L 4058 1632 
+L 4058 1030 
+L 1510 1030 
+L 1510 1626 
+L 1024 1626 
+L 1024 -410 
+L 4544 -410 
+z
+M 4058 0 
+L 1510 0 
+L 1510 627 
+L 4058 627 
+L 4058 0 
+z
+M 2656 4659 
+L 2656 5069 
+L 1043 5069 
+L 1043 4659 
+L 2656 4659 
+z
+M 3475 3872 
+L 3475 4269 
+L 218 4269 
+L 218 3872 
+L 3475 3872 
+z
+M 3149 2739 
+C 3149 3302 2605 3648 1850 3648 
+C 1075 3648 550 3302 550 2739 
+C 550 2189 1088 1837 1850 1837 
+C 2605 1837 3149 2189 3149 2739 
+z
+M 2656 2739 
+C 2656 2419 2285 2221 1850 2221 
+C 1421 2221 1030 2419 1030 2739 
+C 1030 3066 1414 3258 1850 3258 
+C 2285 3258 2656 3066 2656 2739 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-1e" d="M 422 2816 
+L 2970 2816 
+L 2970 3226 
+L 422 3226 
+L 422 2816 
+z
+M 422 1542 
+L 2970 1542 
+L 2970 1952 
+L 422 1952 
+L 422 1542 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-d" d="M 122 -563 
+L 467 -563 
+L 941 685 
+L 358 685 
+L 122 -563 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-84" d="M 1434 1203 
+C 1434 992 1587 838 1798 838 
+C 2010 838 2170 992 2170 1203 
+C 2170 1421 2010 1568 1798 1568 
+C 1587 1568 1434 1421 1434 1203 
+z
+M 1434 3488 
+C 1434 3277 1587 3117 1798 3117 
+C 2010 3117 2170 3277 2170 3488 
+C 2170 3699 2010 3859 1798 3859 
+C 1587 3859 1434 3699 1434 3488 
+z
+M 243 2566 
+L 243 2170 
+L 3347 2170 
+L 3347 2566 
+L 243 2566 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#AppleSDGothicNeo-Regular-b9d"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(86.5 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-15" transform="translate(112.796875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-450" transform="translate(168.296875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(254.796875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-ce4" transform="translate(281.09375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(367.59375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1e" transform="translate(393.890625 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(446.1875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-c" transform="translate(472.484375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-15" transform="translate(526.78125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-d" transform="translate(579.6875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(602.28125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-84" transform="translate(628.578125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-15" transform="translate(684.984375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(740.484375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1e" transform="translate(766.78125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(819.078125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-c" transform="translate(845.375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(899.671875 0)"/>
+    </g>
+   </g>
+   <g id="text_38">
+    <!-- 1번째 비트 시간 -->
+    <g style="fill: #888888" transform="translate(184.111674 16.2) scale(0.1 -0.1)">
+     <defs>
+      <path id="AppleSDGothicNeo-Regular-7e3" d="M 4326 3136 
+L 4326 1069 
+L 4813 1069 
+L 4813 5146 
+L 4326 5146 
+L 4326 3546 
+L 3347 3546 
+L 3347 3136 
+L 4326 3136 
+z
+M 4954 -262 
+L 4954 141 
+L 1670 141 
+L 1670 1440 
+L 1184 1440 
+L 1184 -262 
+L 4954 -262 
+z
+M 3053 1933 
+L 3053 4774 
+L 2560 4774 
+L 2560 3757 
+L 947 3757 
+L 947 4774 
+L 454 4774 
+L 454 1933 
+L 3053 1933 
+z
+M 2560 2336 
+L 947 2336 
+L 947 3354 
+L 2560 3354 
+L 2560 2336 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-ae9" d="M 5030 -448 
+L 5030 5146 
+L 4557 5146 
+L 4557 2854 
+L 3974 2854 
+L 3974 5011 
+L 3514 5011 
+L 3514 -166 
+L 3974 -166 
+L 3974 2445 
+L 4557 2445 
+L 4557 -448 
+L 5030 -448 
+z
+M 3418 1536 
+C 2989 1862 2656 2522 2656 3507 
+L 2656 4038 
+L 3219 4038 
+L 3219 4442 
+L 1869 4442 
+L 1869 4038 
+L 2202 4038 
+L 2202 3507 
+C 2202 2426 1811 1517 1312 1050 
+L 1651 730 
+C 2054 1126 2368 1824 2451 2298 
+C 2541 1875 2854 1421 3162 1171 
+L 3418 1536 
+z
+M 1837 2150 
+C 1587 2374 1370 2682 1370 3507 
+L 1370 4038 
+L 1709 4038 
+L 1709 4442 
+L 339 4442 
+L 339 4038 
+L 915 4038 
+L 915 3494 
+C 915 2624 608 1824 102 1363 
+L 422 1062 
+C 787 1370 1082 2003 1165 2394 
+C 1248 2138 1453 1882 1587 1773 
+L 1837 2150 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-83a" d="M 4838 -448 
+L 4838 5146 
+L 4352 5146 
+L 4352 -448 
+L 4838 -448 
+z
+M 3187 941 
+L 3187 4672 
+L 2701 4672 
+L 2701 3238 
+L 1024 3238 
+L 1024 4672 
+L 544 4672 
+L 544 941 
+L 3187 941 
+z
+M 2701 1350 
+L 1024 1350 
+L 1024 2835 
+L 2701 2835 
+L 2701 1350 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-c5f" d="M 4525 2976 
+L 4525 3386 
+L 1350 3386 
+L 1350 4198 
+L 4634 4198 
+L 4634 4608 
+L 858 4608 
+L 858 1696 
+L 4691 1696 
+L 4691 2106 
+L 1350 2106 
+L 1350 2976 
+L 4525 2976 
+z
+M 5293 262 
+L 5293 672 
+L 243 672 
+L 243 262 
+L 5293 262 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-926" d="M 4851 -448 
+L 4851 5146 
+L 4358 5146 
+L 4358 -448 
+L 4851 -448 
+z
+M 3648 1267 
+C 2874 1728 2195 2643 2195 3667 
+L 2195 4659 
+L 1702 4659 
+L 1702 3648 
+C 1702 2656 1030 1638 211 1126 
+L 531 762 
+C 1178 1222 1754 1907 1958 2605 
+C 2176 1933 2835 1242 3341 896 
+L 3648 1267 
+z
+" transform="scale(0.015625)"/>
+      <path id="AppleSDGothicNeo-Regular-440" d="M 5395 2982 
+L 5395 3392 
+L 4544 3392 
+L 4544 5146 
+L 4058 5146 
+L 4058 960 
+L 4544 960 
+L 4544 2982 
+L 5395 2982 
+z
+M 4717 -307 
+L 4717 96 
+L 1510 96 
+L 1510 1421 
+L 1024 1421 
+L 1024 -307 
+L 4717 -307 
+z
+M 435 4653 
+L 435 4243 
+L 2451 4243 
+C 2310 3213 1408 2323 205 2016 
+L 454 1606 
+C 1882 2061 2918 3130 2982 4653 
+L 435 4653 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-7e3" transform="translate(35.703125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-ae9" transform="translate(122.203125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(208.703125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-83a" transform="translate(235 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-c5f" transform="translate(321.5 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(408 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-926" transform="translate(434.296875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-440" transform="translate(520.796875 0)"/>
+    </g>
+   </g>
+   <g id="text_39">
+    <!-- 칩 4개 합 = -4, ÷4 = -1 -->
+    <g style="fill: #3a9a5b" transform="translate(371.049844 288.285913) scale(0.1 -0.1)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-b9d"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(86.5 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-15" transform="translate(112.796875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-450" transform="translate(168.296875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(254.796875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-ce4" transform="translate(281.09375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(367.59375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1e" transform="translate(393.890625 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(446.1875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-e" transform="translate(472.484375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-15" transform="translate(515.6875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-d" transform="translate(568.59375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(591.1875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-84" transform="translate(617.484375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-15" transform="translate(673.890625 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(729.390625 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1e" transform="translate(755.6875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(807.984375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-e" transform="translate(834.28125 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-12" transform="translate(871.6875 0)"/>
+    </g>
+   </g>
+   <g id="text_40">
+    <!-- 2번째 비트 시간 -->
+    <g style="fill: #888888" transform="translate(385.174844 16.2) scale(0.1 -0.1)">
+     <use xlink:href="#AppleSDGothicNeo-Regular-13"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-7e3" transform="translate(53.296875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-ae9" transform="translate(139.796875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(226.296875 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-83a" transform="translate(252.59375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-c5f" transform="translate(339.09375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-1" transform="translate(425.59375 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-926" transform="translate(451.890625 0)"/>
+     <use xlink:href="#AppleSDGothicNeo-Regular-440" transform="translate(538.390625 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb1390f1eea">
+   <rect x="103.407946" y="8.232522" width="424.08" height="288.288"/>
+  </clipPath>
+ </defs>
+</svg>

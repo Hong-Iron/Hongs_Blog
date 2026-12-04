@@ -172,10 +172,10 @@
       sub: "컴퓨터 시스템"
       slug: "computer-communication"
       url: "/studies/computer-communication/"
-      concepts: 60
-      practices: 7
-      codes: 74
-      heavy: 10
+      concepts: 98
+      practices: 13
+      codes: 147
+      heavy: 26
       units: "연결과 자원 공유 · 패킷 스위칭과 네트워크 구조 · 인터넷 구조와 성능 · 데이터 링크 네트워크: 링크의 실체 …"
 - track: "사람과 심리"
   courses:
