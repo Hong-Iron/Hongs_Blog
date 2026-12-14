@@ -1,5 +1,10 @@
 # Update log shown at the bottom of /about/ (about.html). Newest first.
 # Each entry: date, title, items (one line each).
+- date: 2026-12-14
+  title: 프로젝트 Braid 추가
+  items:
+    - 코딩 에이전트 넷(Claude Code, Antigravity, Codex, Hermes)을 한 스레드에서 쓰는 로컬 작업 공간 Braid를 Projects에 더했어요. 한 에이전트가 사용량 한도에 걸리면 같은 스레드를 다른 에이전트가 이어받아요.
+    - 같은 작업 세 개를 Claude 혼자 할 때와 Braid로 넘겨 가며 할 때를 직접 재 본 결과도 실었어요. 처음 잰 결과에서 드러난 문제 세 가지를 고친 뒤 다시 잰 숫자예요.
 - date: 2026-12-05
   title: 컴퓨터 통신 이더넷부터 NAT까지 추가
   items:
